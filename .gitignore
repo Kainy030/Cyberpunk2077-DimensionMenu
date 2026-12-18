@@ -1,0 +1,23 @@
+# Local dependency checkouts, downloaded packages, backups, and build outputs
+/.local/
+/build/
+/dist/
+/native-build/
+/native/out/
+/native/CMakeFiles/
+/native/CMakeCache.txt
+/cmake-build-*/
+**/bin/
+**/obj/
+**/CMakeFiles/
+**/CMakeCache.txt
+*.dll
+*.exp
+*.lib
+*.pdb
+
+# Local game installation inventory and retired CET/ImGui sources
+/steam-file-baseline.txt
+/mod/
+/tools/
+/docs/distribution.md
