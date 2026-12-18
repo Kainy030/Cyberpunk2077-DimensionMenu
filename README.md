@@ -37,7 +37,7 @@ Official upstream projects are [RED4ext](https://github.com/WopsS/RED4ext), [red
 
 ## Building
 
-Build the native plugin on 64-bit Windows with Git, CMake 3.21 or newer, and Visual Studio 2022 C++ build tools. Install RED4ext, redscript, and Codeware into the game separately for runtime use.
+Build the native plugin on 64-bit Windows with a Git version that supports SHA-256 repositories, CMake 3.21 or newer, and Visual Studio 2022 C++ build tools. Install RED4ext, redscript, and Codeware into the game separately for runtime use.
 
 From the repository root, fetch the pinned SDK and build the plugin in PowerShell:
 
